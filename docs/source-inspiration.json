@@ -1,0 +1,8 @@
+{
+  "source_repo": "gumslone/GumCP",
+  "source_reference_url": "https://github.com/gumslone/GumCP",
+  "reference_only": true,
+  "copy_code_allowed": false,
+  "implementation": "original",
+  "recovery_batch": 2
+}
